@@ -1,6 +1,6 @@
 # Chonk Out — Privacy Policy
 
-_Last updated: 2026-08-17_
+_Last updated: 2026-09-28_
 
 Chonk Out ("the Game") is developed and published by Kyro Games ("we", "us").
 This policy explains what data the Game handles and why.
@@ -41,8 +41,27 @@ rating.
 
 Partner policies:
 - Unity LevelPlay / ironSource: https://www.is.com/privacy-policy/
+- Google Firebase (analytics and crash reporting, iOS): https://firebase.google.com/support/privacy
 - Additional mediated networks, when enabled, are listed in the LevelPlay
   partner documentation.
+
+## Analytics and crash reporting (iOS)
+On iOS the Game uses Google Firebase Analytics and Firebase Crashlytics to see
+how the Game is played and to find and fix crashes: for example which levels
+are started, completed or failed, which power-ups are used, and what went wrong
+when the Game crashed. We use this only to keep the Game working and to improve
+it. It is never used for advertising or profiling, and never to contact anyone.
+
+- Data processed: a random identifier that Firebase creates for your
+  installation (not an advertising identifier), device information (model, OS
+  version, language), a coarse region derived from the IP address, gameplay
+  events and crash reports.
+- Advertising features are switched off: the Game does not collect the
+  advertising identifier (IDFA) or the vendor identifier (IDFV), and ad storage
+  and ad personalisation are disabled.
+- Analytics data is deleted automatically after 2 months.
+- The Android version of the Game does not use Firebase; it is switched off
+  there.
 
 ## In-app purchases
 Purchases are processed entirely by Apple App Store or Google Play. We never
@@ -51,6 +70,8 @@ platform.
 
 ## Deleting your data
 All game progress lives on your device, so uninstalling the Game deletes it.
+Analytics data is deleted automatically after 2 months, and uninstalling the
+Game resets the installation identifier.
 To request deletion of any data held by our advertising partners, write to
 dozkanart@gmail.com and we will pass the request on. We answer within 30 days.
 
