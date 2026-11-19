@@ -73,11 +73,11 @@ All game progress lives on your device, so uninstalling the Game deletes it.
 Analytics data is deleted automatically after 2 months, and uninstalling the
 Game resets the installation identifier.
 To request deletion of any data held by our advertising partners, write to
-dozkanart@gmail.com and we will pass the request on. We answer within 30 days.
+support@kyrogames.com.tr and we will pass the request on. We answer within 30 days.
 
 ## Changes
 We may update this policy as the Game evolves; the date above reflects the
 latest revision.
 
 ## Contact
-Kyro Games — dozkanart@gmail.com
+Kyro Games — support@kyrogames.com.tr
