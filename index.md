@@ -1,6 +1,6 @@
 # Chonk Out — Privacy Policy
 
-_Last updated: 2026-11-30_
+_Last updated: 2026-12-01_
 
 Chonk Out ("the Game") is developed and published by Kyro Games ("we", "us").
 This policy explains what data the Game handles and why.
@@ -60,6 +60,17 @@ and never to contact anyone.
   the advertising identifier, and its ad storage and ad personalisation are
   disabled.
 - Analytics data is deleted automatically after 2 months.
+
+## Install attribution
+The Game uses Tenjin to measure install source: whether you installed it
+after seeing one of our ads, and which ad campaign that was. Tenjin receives
+the advertising identifier where it is available (on Android outside the
+regions listed above; on iOS only if you allow tracking), device information,
+IP address, the install time and a few game events (finishing the tutorial,
+reaching certain levels, purchases and ad revenue). In the European Economic
+Area, the United Kingdom and Switzerland, Tenjin is told not to process
+personal data for you (opt-out). Tenjin privacy policy:
+https://tenjin.com/privacy/
 
 ## In-app purchases
 Purchases are processed entirely by Apple App Store or Google Play. We never
